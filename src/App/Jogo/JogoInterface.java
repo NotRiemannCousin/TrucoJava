@@ -79,7 +79,10 @@ public class JogoInterface extends JDialog {
 
         mesaPanel.removeAll();
         for (Carta carta : jogo.getCartasNaMesa()) {
-            mesaPanel.add(new JLabel(new ImageIcon("caminho/para/imagem/" + carta.toString() + ".png")));
+            String naipe = carta.getNaipe().toString().toLowerCase();
+            String valor = carta.getValor().toString().toLowerCase();
+            
+            mesaPanel.add(new JLabel(new ImageIcon(String.format("imgs/cartas/%s/%s.png", naipe, valor))));
         }
 
         boolean podeTrucar = jogo.getValorMao() < 12 && dupla1.getPontosJogo() < 11 && dupla2.getPontosJogo() < 11;

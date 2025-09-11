@@ -22,6 +22,13 @@ class TrucoGUI extends JFrame {
     private List<Dupla> duplasCadastradas = new ArrayList<>();
 
     public TrucoGUI() {
+        
+        // adiciona AiKath, KG, Karin Gulin e King Goblin
+        jogadoresCadastrados.add(new Jogador("AiKath"));
+        jogadoresCadastrados.add(new Jogador("KG"));
+        jogadoresCadastrados.add(new Jogador("Karin Gulin"));
+        jogadoresCadastrados.add(new Jogador("King Goblin"));
+        
         setTitle("Jogo de Truco");
         setSize(600, 400);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
