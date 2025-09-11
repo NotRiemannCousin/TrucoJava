@@ -78,7 +78,6 @@ public class SelecaoDuplasDialog extends JDialog {
 
     private void iniciarJogo() {
         if (duplasSelecionadas.size() == 2) {
-            // Simulate initializing points
             JOptionPane.showMessageDialog(this, "Jogo iniciado com pontos: Dupla1 - " + pontosDupla1Field.getText() + ", Dupla2 - " + pontosDupla2Field.getText());
         }
     }
