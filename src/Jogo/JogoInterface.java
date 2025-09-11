@@ -11,14 +11,13 @@ public class JogoInterface extends JDialog {
 
         JPanel panel = new JPanel(new BorderLayout());
 
-        // Top Panel - Info
         JPanel infoPanel = new JPanel(new FlowLayout());
         infoPanel.add(new JLabel("Dupla 1: 0 pontos"));
         infoPanel.add(new JLabel("Dupla 2: 0 pontos"));
         infoPanel.add(new JLabel("Valor da Mão: 1"));
         panel.add(infoPanel, BorderLayout.NORTH);
 
-        // Center Panel - Cards
+    
         JPanel cardsPanel = new JPanel(new GridLayout(4, 3));
         for (int i = 0; i < 12; i++) {
             JButton cardButton = new JButton("Carta " + (i + 1));
@@ -27,7 +26,7 @@ public class JogoInterface extends JDialog {
         }
         panel.add(cardsPanel, BorderLayout.CENTER);
 
-        // Bottom Panel - Actions
+        
         JPanel actionsPanel = new JPanel(new FlowLayout());
         JButton descartarButton = new JButton("Descartar");
         descartarButton.addActionListener(e -> JOptionPane.showMessageDialog(this, "Descartar"));
